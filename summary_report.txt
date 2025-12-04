@@ -1,0 +1,12 @@
+Weather Data Summary Report
+---------------------------
+
+      temperature             rainfall   humidity
+             mean   min   max      sum       mean
+month                                            
+1       20.870968  12.4  31.4    299.0  64.832258
+
+Key Observations:
+- Temperature varies across days and months.
+- Rainfall totals show the wetter and drier periods.
+- Humidity relation can be checked in the scatter plot.
